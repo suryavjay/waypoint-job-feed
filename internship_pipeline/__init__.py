@@ -1,1 +1,1 @@
-"""Private, local internship discovery and application preparation. Never submits."""
+"""Collect and reconcile public Summer 2027 internship listings."""

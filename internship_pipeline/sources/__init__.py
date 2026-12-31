@@ -1,1 +1,1 @@
-"""Independent internship feed and ATS adapters; no application submission."""
+"""Read-only adapters for community feeds and employer job boards."""
